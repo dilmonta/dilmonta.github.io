@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilmon T A portfolio</title>
+<meta name="claude:search" content="Personal engineering portfolio of a materials engineering master's student focused on metal recycling and process metallurgy. Visitors read about lab projects such as pyrolysis of lithium-ion battery black mass, a wave energy buoy prototype, and industrial NDT inspection work. Copper-coloured header with a portrait, photo-led project sections, skills and contact details. Also called an online CV or engineering portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15181b);--ink:light-dark(#16191c,#eceae6);--mute:light-dark(#5b6168,#a6abb0);--cu:#b85c2e;--cuDeep:light-dark(#8f4320,#d9824f);--tl:light-dark(#0b6f7c,#4fc0cc);--line:light-dark(#e3e0dc,#2b3034);--card:light-dark(#f6f3f0,#1d2125)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:14px}
+h3{font-size:22px;font-weight:600}
+img{max-width:100%;display:block}
+a{color:var(--tl)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;max-width:62ch;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--cu);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{font-family:Archivo,sans-serif;font-weight:800;margin-right:auto}
+nav a{color:#fff;text-decoration:none;font-size:15px;padding:8px 2px;opacity:.92}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--cu);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,6vw,58px);font-weight:800}
+.hero p{font-size:18px;max-width:52ch;margin:18px 0 0;color:#fff4ec}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px}
+.facts div{font-size:14px;color:#ffe6d6}
+.facts strong{display:block;font-family:Archivo,sans-serif;font-size:26px;color:#fff}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;box-shadow:16px 16px 0 #7a3416}
+.cta{display:inline-block;margin-top:26px;background:#fff;color:var(--cuDeep);padding:12px 20px;border-radius:4px;font-weight:600;text-decoration:none}
+@media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.hero figure{max-width:300px}}
+</style>
+<nav><div class="wrap"><b>Dilmon T A</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Dilmon Therpurakkal Anirudhan</h1>
+      <p>Materials engineering student at RWTH Aachen, specialising in sustainable process metallurgy and metal recycling. I bring two years of industrial quality inspection and hands-on lab work on battery recycling.</p>
+      <div class="facts">
+        <div><strong>M.Sc.</strong>Materials Engineering, RWTH Aachen</div>
+        <div><strong>2 years</strong>QA/QC and NDT in industry</div>
+        <div><strong>4 methods</strong>VT, MT, PT, UT</div>
+      </div>
+      <a class="cta" href="#contact">Get in touch</a>
+    </div>
+    <figure><img src="img/me.jpg" alt="Portrait of Dilmon Therpurakkal Anirudhan"></figure>
+  </div>
+</header>
+
+<style>
+.proj{border-top:1px solid var(--line)}
+.ph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:28px}
+.tag{color:var(--cuDeep);font-weight:600;font-size:15px;margin:0 0 8px}
+.ph ul{padding-left:20px;margin:14px 0 0}
+.ph li{margin-bottom:6px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.nums div{background:var(--card);padding:14px;border-radius:4px;font-size:14px;color:var(--mute)}
+.nums strong{display:block;font-family:Archivo,sans-serif;font-size:28px;color:var(--ink)}
+.nums .hl strong{color:var(--cuDeep)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+.wide{margin:28px 0 0;max-width:860px}
+.wide .scroll{background:#fff;border-radius:4px;padding:10px;border:1px solid var(--line)}
+.wide img{min-width:640px;width:100%}
+@media(max-width:820px){.ph{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Lab and design work from my master's at RWTH Aachen and my bachelor's in mechanical engineering.</p>
+
+    <div class="ph">
+      <div>
+        <p class="tag">IME Process Metallurgy and Metal Recycling, RWTH Aachen · WS 2024/25</p>
+        <h3>Pyrolysis of lithium-ion batteries before metal recovery</h3>
+        <p>In the Thermal Operations practical course, I carried out the thermal conditioning of discharged NCA battery cells. Heating them without oxygen breaks down the electrolyte, binder and separator, so the black mass with lithium, nickel and cobalt can be recovered more safely and efficiently.</p>
+        <ul>
+          <li>Ran the reactor at 750 °C under nitrogen, heated at 350 °C/h and held for 2 hours</li>
+          <li>Sent the off-gas to an FT-IR analyser and plotted gas concentrations over time</li>
+          <li>Linked each gas to its source: CO₂ as the main product, HF from the LiPF₆ salt and PVDF binder, propylene and ethane from the PP/PE separator</li>
+          <li>Wrote the full protocol, including mass balance and discussion</li>
+        </ul>
+        <div class="nums">
+          <div><strong>750 °C</strong>set temperature</div>
+          <div><strong>6 L/min</strong>N₂ gas flow</div>
+          <div class="hl"><strong>14.97 %</strong>mass loss, close to the expected 15 %</div>
+          <div><strong>&gt;2000 ppm</strong>peak CO₂</div>
+        </div>
+      </div>
+      <div class="gal">
+        <figure><img src="img/setup.jpg" alt="Pyrolysis reactor with gas lines and FT-IR connection in the IME lab"><figcaption>Reactor and gas lines</figcaption></figure>
+        <figure><img src="img/before.jpg" alt="Three battery cells on a lab balance before pyrolysis"><figcaption>Cells before</figcaption></figure>
+        <figure><img src="img/after.jpg" alt="Blackened battery cells on a lab balance after pyrolysis"><figcaption>Cells after</figcaption></figure>
+      </div>
+    </div>
+    <figure class="wide">
+      <div class="scroll"><img src="img/offgas.jpg" alt="Line chart of off-gas concentrations over time measured by FT-IR during pyrolysis"></div>
+      <figcaption>FT-IR off-gas concentrations over time. CO₂ rises first, then CO and methanol; short HF peaks point to the electrolyte salt and binder breaking down.</figcaption>
+    </figure>
+
+    <div class="ph proj" style="padding-top:36px;margin-top:44px">
+      <div>
+        <p class="tag">B.Tech final project, AISAT Kalamassery · 2019</p>
+        <h3>Energon: a buoy that turns waves into electricity</h3>
+        <p>A team project to design and build a small wave energy converter. As the buoy rocks on the waves, a rotating mass swings and turns a shaft. Spur gears step up the speed and drive a permanent-magnet DC generator that charges a lead-acid battery.</p>
+        <ul>
+          <li>Calculated the spur gear geometry: pitch circle, outer diameter, tooth depth, thickness and clearance</li>
+          <li>Modelled the assembly in 3D CAD (Creo)</li>
+          <li>Selected materials: cast iron gears, mild steel shaft and rotating mass, steel ball bearings</li>
+        </ul>
+        <div class="nums">
+          <div><strong>1 : 2</strong>gear ratio</div>
+          <div><strong>50</strong>teeth, 14.5° pressure angle</div>
+          <div><strong>70.56 mm</strong>pitch circle diameter</div>
+          <div><strong>400 g</strong>rotating mass, Ø 45 mm</div>
+        </div>
+      </div>
+      <div class="gal" style="grid-template-columns:minmax(0,1fr)">
+        <figure><img src="img/cad1.jpg" alt="CAD model of the Energon gear train with red rotating mass and green pinion" style="aspect-ratio:auto"><figcaption>CAD model: rotating mass, spur gears and generator</figcaption></figure>
+        <figure><img src="img/cad2.jpg" alt="Second view of the Energon CAD model" style="aspect-ratio:auto"><figcaption>Second view of the drive train</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.alt{background:var(--card)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.steps div{background:var(--bg);padding:16px;border-radius:4px;border-top:4px solid var(--tl)}
+.steps strong{font-family:Archivo,sans-serif;font-size:24px;display:block}
+.steps span{font-size:14.5px;color:var(--mute)}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:36px}
+.edu p{margin:6px 0 0}
+@media(max-width:720px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.edu{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="tag">Gravitech Inspection Services, Cochin, India · 09/2019 to 09/2021</p>
+    <h3>QA/QC Engineer (Trainee)</h3>
+    <p class="lead" style="margin-top:10px">Two years inspecting welded fabrications and metal parts with four non-destructive testing methods.</p>
+    <div class="steps">
+      <div><strong>VT</strong><span>Visual testing of welds and surfaces</span></div>
+      <div><strong>MT</strong><span>Magnetic particle testing for surface cracks</span></div>
+      <div><strong>PT</strong><span>Liquid penetrant testing for open defects</span></div>
+      <div><strong>UT</strong><span>Ultrasonic testing for internal flaws</span></div>
+    </div>
+    <div class="edu">
+      <div>
+        <h3>M.Sc. Materials Engineering</h3>
+        <p class="tag" style="margin-top:6px">RWTH Aachen University · 04/2023 to present</p>
+        <p>Specialisation in Sustainable Process Metallurgy and Metal Recycling. Courses include process metallurgy and recycling of iron, steel and non-ferrous metals, thermal operations in non-ferrous metallurgy, sustainable iron- and steelmaking, and transport phenomena.</p>
+      </div>
+      <div>
+        <h3>B.Tech Mechanical Engineering</h3>
+        <p class="tag" style="margin-top:6px">AISAT Ernakulam, APJ Abdul Kalam Technological University · 2015 to 2019</p>
+        <p>Electives in non-destructive testing and sustainable energy processes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:20px}
+.sk ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{background:var(--card);padding:6px 12px;border-radius:999px;font-size:14.5px}
+@media(max-width:820px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="sk" id="sk"></div>
+  </div>
+</section>
+
+<style>
+.contact{background:#22272b;color:#f1eee9}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:24px 60px;align-items:flex-end;justify-content:space-between}
+.contact h2{color:#fff}
+.contact p{margin:4px 0;color:#d7d2cb}
+.contact a{color:#f0a273}
+footer{padding:18px max(5vw,16px);font-size:13.5px;color:var(--mute)}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p>Open to HiWi positions, a mini thesis or an internship in metal recycling and process metallurgy.</p>
+    </div>
+    <div>
+      <p>Email: <a href="mailto:dilmonta223@gmail.com">dilmonta223@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/dilmon-therpurakkal-anirudhan-952089190/">dilmon-therpurakkal-anirudhan</a></p>
+      <p>Based in Aachen, Germany</p>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">Languages: Malayalam (native), English (fluent), German (A2, learning)</div></footer>
+
+<script>
+{
+const groups=[
+ ['Metallurgy and recycling',['Ferrous process metallurgy','Non-ferrous process metallurgy','Li-ion battery pre-treatment','Pyrolysis','Transport phenomena','Process control']],
+ ['Lab and testing',['Inert-gas furnace operation','FT-IR off-gas analysis','Mass balancing','VT · MT · PT · UT','Inspection reporting']],
+ ['Software',['Ansys Fluent','SolidWorks','AutoCAD','Python','C++','MS Office']]
+];
+document.getElementById('sk').innerHTML=groups.map(g=>'<div><h3>'+g[0]+'</h3><ul>'+g[1].map(s=>'<li>'+s+'</li>').join('')+'</ul></div>').join('');
+}
+</script>
+</body>
+</html>
